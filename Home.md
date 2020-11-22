@@ -1,1 +1,1 @@
-# Manual de Instruções de uso do painel administrativo do plugin
+## Manual de Instruções de uso do painel administrativo do plugin
