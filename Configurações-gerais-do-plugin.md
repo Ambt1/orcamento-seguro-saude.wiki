@@ -1,6 +1,6 @@
 Para que seja possível criar um novo plano de saúde, é necessário cadastrar antes:
-* **Modalidade do Plano**
-* **Status de lead**
+* [**Modalidade do Plano**](#cadastro-de-modalidade)
+* [**Status de lead**](#cadastro-de-status-de-lead)
 
 ## Cadastro de Modalidade
 No submenu do plugin, clicar em ***Modalidades***, em seguida na tela que irá aparecer basta preencher com o título da modalidade e clicar no botão azul **Adicionar nova modalidade** para que ela entre no sistema
